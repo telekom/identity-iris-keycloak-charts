@@ -10,14 +10,14 @@ SPDX-License-Identifier: CC0-1.0
 
 This chart installs [Keycloak](https://www.keycloak.org/documentation.html).
 Recommended to use with customized keycloak docker
-identity-iris-keycloak image version >= 1.1.2 (see [Important links](#description)).
+identity-iris-keycloak image version >= 1.7.0 (see [Important links](#description)).
 Default settings in this template are prepared for non-prod environments.
 
 ## Version
 
 | Installed software versions | Version Info |
 |-----------------------------|--------------|
-| Keycloak                    | 26.7.2       |
+| Keycloak                    | 26.8.2       |
 | PostgreSQL                  | 18.6         |
 
 ## Description
@@ -25,7 +25,7 @@ Default settings in this template are prepared for non-prod environments.
 **Important links:**
 
 - Keycloak
-    - [Keycloak documentation](https://www.keycloak.org/docs/latest/release_notes/index.html#keycloak-26-7-2)
+    - [Keycloak 26.8.2 release](https://www.keycloak.org/2026/11/keycloak-2682-released)
     - [Docker image (Quay.io)](https://quay.io/repository/keycloak/keycloak)
     - [GitHub repository](https://github.com/keycloak/keycloak)
     - [Iris keycloak image (IKI)](https://github.com/telekom/identity-iris-keycloak-image)
