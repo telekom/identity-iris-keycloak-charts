@@ -4,6 +4,13 @@ SPDX-FileCopyrightText: 2025 Deutsche Telekom AG
 SPDX-License-Identifier: CC0-1.0    
 -->
 
+# [5.2.0](https://github.com/telekom/identity-iris-keycloak-charts/compare/5.1.0...5.2.0) (2026-12-02)
+
+
+### Features
+
+* upd image version which has a fix for  Java4Shell: CVE-2026-114938) ([c507c26](https://github.com/telekom/identity-iris-keycloak-charts/commit/c507c263e8d9fd89d6e185d307bedbe2323e4860))
+
 # [5.1.0](https://github.com/telekom/identity-iris-keycloak-charts/compare/5.0.0...5.1.0) (2026-11-27)
 
 
