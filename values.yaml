@@ -181,7 +181,7 @@ replicas: 1
 
 autoscaling:
   enabled: false
-  keda: false
+  keda: true
   minReplicas: 2
   maxReplicas: 16
   fallbackReplicas: 8
