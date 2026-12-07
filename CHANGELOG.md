@@ -4,6 +4,13 @@ SPDX-FileCopyrightText: 2025 Deutsche Telekom AG
 SPDX-License-Identifier: CC0-1.0    
 -->
 
+# [5.3.0](https://github.com/telekom/identity-iris-keycloak-charts/compare/5.2.0...5.3.0) (2026-12-07)
+
+
+### Features
+
+* reintroduce separate hpa config ([#84](https://github.com/telekom/identity-iris-keycloak-charts/issues/84)) ([62416fb](https://github.com/telekom/identity-iris-keycloak-charts/commit/62416fb5dfe564d008139795f2b06c0b99513ed8))
+
 # [5.2.0](https://github.com/telekom/identity-iris-keycloak-charts/compare/5.1.0...5.2.0) (2026-12-02)
 
 
